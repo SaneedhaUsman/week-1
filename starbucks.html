@@ -1,0 +1,134 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Starbucks Coffee Company</title>
+  <link rel="stylesheet" href="starbucks.css">
+</head>
+
+<body>
+
+<header class="bg-white border-b">
+  <nav class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+
+    
+    <div class="flex items-center gap-10">
+      <img class="logo-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAMAAABC4vDmAAAAk1BMVEX///8AcEIAbj8AbDsAaDQAajgAZjAAYikAZC0AYCT6/Pvs8u/0+PYAXBsAXR7n7+vO3dXd6OK80MXV4tsAWRKmwrNjlXi1zMBEg1+PsZ7C1cuvx7olc0d8pIyWs6BznoRSiGY4fFVdjm4AUgAgbT6GqZOdu6opeVBslXkATABLgFtYknQWdkozd0ypva5IimgAPgAqrSKSAAAYtklEQVR4nMVc6WLiyK62a/MK3liMMRgTttNAuO//dFdSlcEYmySdmXPqx/R02ouskj59WiqW9esVBkmSZTGsLEuiIPz9E38nTjzdV9tNfiwZl7A4O9b55lQt5sn/RJ6kOJzVxHMF5wyWbRb+P+fCGU/sahlH/1WJFtujUvIuSt9iwuX16fDfkSss9mIk+KtAskcwrkaXdez/yyIF+1yIXg3JSvRrTPHN+t8Uq5iN+yWCd5fRwR3YSa68Kv63RMplzxbdFWVF9bCRCbb5N8Qq8jEffKdtT8CiF/0baNTl3f5psZINfyeSLTdwUTB6d4kt+Tn4B0WKKu+tSLatCrzu9sVVUi3+KZH8RfluX3DxDQWXQn1xHVOb7B+RqcidtyiJKO4t6dLwj2SsDfA94nvr3wfHcC+G94RBtCvL67WuzdXz+s+f+notyzffII6/VVaWD4EPypSnRZFlHWLgI2tYD4MHwNbvLGsq35puWQzcF+Rv71Pbv2cR/sr7wppU2ntjlH/hGcL+W8wK6q+cDqjAoU+myxfQgJ/Td+PXK7u+sYv78l4fnhy/lAmWs/8LmYo3XtdebtWhAJn63o1q82NsSN9TuPYnV08Pj+3vyQSGdfuhVEv1XZlgBz/bd45fbhzEUnn8USxMh2gTiOCM3GddsCdPWj15B1fj0eU4KFX9A13N3UGZnMwKp1vZejPbdLbvsRSbHQCRhnmWvHxbV9nuDVur4AI/nk3u2uLV890bczMT3oICSvTGyOTtm0w5Gd47/HoduaKq8c5xBwdTT19XNsz8XcixRf6tHfTrt+4jmsAV18QemNTvDhrc8XFruVM1kSTcvn9e1RWgT6bNexxn7J7KLWvgTwaaM9cVU6MZZTstRh6P3z7P9r4RntcDmRJv+LAzv18brRx5JRkPAGvMXZHZZlxMW3uiUy/I68XANor+ANpaaT/PZseq2jIHH8vz1uXZBolCMNN2JAQp6LPtUv4O7/GOp8X00G+rzPmCYEXlwI3HyAqT9CzBvMu2w6BKsnvkZnzafWLMuVS3NPK7EPZY/M97Y98OGZTY6u+ebsayQ4aSkZBCKIfWRzdAL0f5Wt8wbFzvjX3qDN13N6UwPXeE8hezarU4TOdpOl8euvQti81mvvPClp2+rGQ3eBvm5e8+5+v15oNttht++BaSkUF2IFa/kikcph1SMjEbum8+to/FshwCYO9X5bn9kLUypzoc7fEALgQ1Y0AmonxAKt6lcz9ZiT2gKG4DqOwlq/tD8wLw2Y0wFRn4KPGLhG01kDzLGt7oV9JW677bAjREDw0uGiDZvZ4bBlE2P+yr8+12Ps9Wi2XcVyAOB2TiR3xhiEUItw+sCNq03WQDqureF8aH/fbijB0lpIQ4BKFEOZ53Oe+nHeowHVI+vS9AGih6MomY9tzRrrno/7B2QhUkh3zHBVU/uVACRVKK+AzGOV7O0oebh7N+3Ts6AAQUR8pX69AxQOkHBf0Mlp8aU4/3uWNYMXNHt/0nIGeaLj8X55FmrYAt3mU1N9dHl/7nGTKlX/eKOREFYtZQ+c9edTMbZfaTtY0xUKctIp8++U0wzYEkMnRhBsRgFeN7Y69XUdIAeaAJ86iLoBpG+NZYTdSP7R6YSnoSWhnu7Ggzb/pin/4cDKw6EIBz4W4PgbXsR/Nds7s6AnVVlej9utPKR1GOK1fAo4X597SEXFPUlLEvOe8v60RbIdYFMP3LljMwuHMljYSuAjLYPFreYVyrhB2f4XmqLVsumx9Q/ZlJB2L8vCiKdGFTsYOhksYLYEbuMtgNMqGg5ioulM0XKYpAVWU2yvdTMLzPfT3R5ug83qatRT0TH2OIu/teJB7oqF61wL8wmRLjceIwNbdyLpbWwIoZK/3UtcdFdDX+UD/UEE5nTGik1isz17D2MzLNN/n5sQNqks+fDC+8MTJtj8RZgS+wfDju3Djgx0qw2o8h2WaKyWcqnq0mKn94iOGWo7bmDYx4D8gLD51YlCnOL9UFsWqt4F2RYO6gotDfGA/8nEH0mMPl06t082eLCVct1DPdinYOaXoF/E0OtgeLvcYLzi6Wz5mXWnuwmFlczJfzTkMoKqZLYL8jRMYURPNBa2qZ1FzaHVbaeluibZq1lGc89o2JlAqIWBhPbCcGcfjGD7HWyj3HcR3v49xoOFreJmPHdZ3RGK0I8jXuHuCNjFM66QxX91eamrgPI57RT9huyERidCG4fsP5JoQ9gS2ck0NhPMGwZcqMSe1wnY2R5iFuHATbWP6Jg2pj+CdxHZIq1v73gCp/Qj9whvKvOYKUXFmpQmWmEpkxIguv94vFCuvHJh/B2p8r8tWqOqLMkJ1iVIuxiLNB0gQX7oZqt6Yz5zZ/L7wnNH/9CPxuL8P7RGgtBO7LGb7bIcsNAWS0LSQjNIEEHxOg8hGKc64+LYuhaBkaCd8NQFvCn0ONxls1ULDVtSp+s8B2AYPBNoBXhQhsjm8laRGh1Bd81UIg/4gLzF8w2vGZDz+T4FEHhbVzihpsN/AeDaAN1wupeKMGcq9El9KdAt/jFVbo2S5sC3qLl8xLwevZguuG0YqDA58h9ahnMW3vLbSWLsAHKIkdG7/n5cCOUE2Zn8z20AcMcGQDyLg/sG+XyMrGKBrRVNvDoAPBjWQGjZOVkwN4gp4Zoml4PtKASWBl2sPkAPLEil6k92+OH6AG0sHaPGiP70Q+NXcQY0lTENNQDPyvS5qSEKYl2AZ4JX3oMUT1jgIkeZBvBrnG7aGEmMIy0zaHdq8G8q6mWw3wZG05Wu5B2ePMConAHpa559bVfuZSifEA0L2uwLTt07o0YAyaGicoLzp71RRu+gHRL/kdA8Bm2bE/Q5037aKRD0BI/QX4HBAKvQ9FDKMogH/SqXk8AR368KPIJ/tBQ5+6eDnAARpLk/sxuz+FxH6hYU8fYBwdiArj6XqxXy/v4wce+QNCPujOK+j54mXHT484Eox1KoDfQJpCoZYN9Zd5PJ/Pi6yHampSkHn2c9IcFrMrg1RAPCYQIOKRUFO6D7wP0xP+AratiBCCJ4hPxCmEHh/tETRxJ6AcLBFA+Ap++mT1sIEK/5y67NqSODgcvZe0Hx0atg/pB+wHMsakZPJNqcQKXSqwh4Do4xD5LgqVdFkxphd528AKYU/wz5VUjx8n+11fT4ZJCw0dQo2VjG12hb8BK2l1GgLIQKP2ZgByAPBbBQct+5DeMtzLpC9/4PKYPrS1lyO0t5M8Nj+JV2Igkx3hhRiOkbhQj+HgikeiHTof9dn9aGXea2UDP8AKKunVpRJUr1BY4rgtm50PXXS/cMPZrACPSea3plQKXF8951iwBWhNWMRDE18jNZWzhw3FVQnhuaWqDcccMgSTQoUuCdx09GvpSAjTeeWyXGRBGETznDqBSPCkp5jwHHOB487Wy8/V0y4iTgFsIsDgjgBU+5XgbaqTPFlsAq5SadWgWiE8T8K2odM67/ereqxbU0x55S3nIAPZyHPyKvk21e96SpJJ/JGuDIMSEBRS6Q3REHJ+HlPazTfwV4B627rnTOZNGteDQ66ajETz3+qeSBiFju4k8unnJL4FkU4EVFujNx0bJPFfyeFZ4iX+ldkjkDyWOrSs2pUv1qSiwfLSnnxAN40f0nO5fZCd6ql0xjcB4SZaExJbVMPSMSWJaCTsC94uG0cGZoUbnkq4ESReSBu5aacUK+845x+ODynYFgO4wi4hIMYkb21H9Fx5Yxcw8aULkSMk5oMOHpTKVG+WguuxDWVsvwIr0IVzDAIgDCW/HUvh25YNLprJLObhM8L9puS83KyaeBTMV6tztzOK3CQBn8CcOKzhEwL097G5R5NTW93MXxn1NgLBkEwhIHDc6W5FQdbnfXrvKy1yCVmI2Jgs2U/iOLn7ziF3xGsbhaYuIAoTMwRUQD/MtD5wzZWj1EfTTT5LDAHYZKPbIAggZlkv7THIOxz71OxiEM+n87iHawVT1d8V5agEcGlW4t5CTl/Ty1WTffjTxbSBqYOnq/XopkgfQMHAqQagkwEMLN/2R5f5YKMW4ySwdMJP/8btMqGMo4caQS5F/bfgyjg2PoOdAYTBorWbv7R0mpUc1JuhJA83CgCaunoQPbBCgoDtdqu68ZhpBIHUkCIR/ClfAKEjlqOmbYoV6UJcND2VjXH39uypGgrITCRsqf2PUrlOrTllzBRH19r36E+8qeqJ9A+x1HGl43I2RQ4yGXM+HilD6IQjj8eeu9xEC0VKSAGpzr7ZETd/oFu0H1FCBr6K5BQplw8aovZpn1BCynvtlDsjsNnR5GQRm7+rBkJkVSRR0NO0p8wTbEli3wGFwpyEkndbllut/GB91XbDETggTqFwqE4Sav+6feqQJNk0Vw82yQg9ws1dAObkU+3i11ehyI8cWwsF29cSCoRwR86ltkeNAZBQAJXEA5G+VP2GbmrnyaJ8zI4hs/cb7OeibFwz6OmPji1ibto8iCb5JqvlQidUSLSk/n+MQuiijaEzbhGQdNe99RstZKMtSkdPlD4+0dL0VdES+TzGQ/x4et+iMfRqXR09LO4r77hf77GHQi4KEMuOGDKkyUxex8+IwxpFrI96bpO0ut/t+K58EPgwSjevJokt6wR3FcuisaPDKdoe7oAfpFVd3/YZahqjJj0Y95ZgrBJ65rJv4nK1TBqOEczzHXyaS9Q/TFqpTry3R86rTBpo4KHOQtMECmoQR7plZvxKuExGmrhQPxULKmjqfk8zRDijy/r+iDArXifr4w3vnynxTJjgWPNBS6KuSq19pfsQZjLzpWO+BoeKneFAo8rVcJxJBqdxMZ76sKnMzTTTllvtg/aop7CDGqUyDBapPLRBsDNyjKGun5CL/qJHsNoNBSeyiAPm1HMce+V6V3CGQfbVIEKb60IAXsGuiS4eYlxqShyv2hL1/JW/JntmvqInyEwyyvd0nMN2FzlTBTfseosCkFLaAj07Bfgh0gwZF8MNjCcv4rCG3G2XLbGSOF3UO21LTLBr3e2roYFAJqYfP8d8HIVbinu/7mVheYNgAdVLHngGZDtZr1McPP9zNeyNy2tVYHGEnvDhNPmEc1kXkT99Hs2lvVooXVfDHeHYaUCAFdt+mcCaAKM4pbrC7DW4IhL4bgSDTCSZzzwtFqDl+GLGPRpyoGodZTpCoTqwHeiiTW8BnmmuBF97HRxxwDldibwwAPggV4SdZK7fbf1hXQ03a9bMHDXDdBFZHxNqbRzz8OQjTOAHS7N5TaBBsxm9qXDgYAvVivBCrFDhVxA53shXoeD6XI8ENzVPCDRMutdV45T+81kFVDpgMUOqiek0u/qa3sm3YzMLYfqsiOe4zUnJ6Blxe//YJTPW7c//oG3duzOHDz67E+x4v33KhBgODtwMj8IUl4x77t2rkwMLjY8uxbYLBmiMhaSqJ1xnl1mzQWE6c5yPng5DUbudaW/crGhi+NSRmc/P2ReKIj/DYhBNQlB3I/R09ea5osC4cFaNRvz5ayUgqNwXSJ8kZGRYyyPhSGNZ+Tq12F2xKW4Qj6LyXK6LENYLVqmyd3yDRDqMXykL5SHAbigZnjbwA+9h8otZSCwwUl0NqxJk6vBt9Emvh0aYEj2AbplZRPsBsWb3Kk1OCQER+SR+KwD0u+agFoppXkOdeyyTWqmjnesJQO94tOnuXJKuPDPk4JR5e9QFz3lgxCK9I8lrbPZroVzTKUOhCEZgQymKtnHwcjQDBTb35OEpP65GWnjmHOdJED+KGyqPWkKh31AugP5ufyFUYorWtH0a2yBZweqNP500LxB7SBwM5QRtTdp2auBS1RoOmzIQ08QeaTzpn+gwJibLBhHfLJyXIZsiQ6dEUDX9u6IZWtcV5nhm4pxqPyDGbjt3KuOaZkzgXqqruOYoKLv2vp39JSRgnCDvw8yYWuZY1zKAnZg57VJHOj+lTFg9j3CUSjoPS6NkSDqnhg+iEXiWhgQ9pov0jb9VFTJ0KvhFqHbH0tnMfa4oWFFn9xo1TofFng4Rys7nppgdLU61FMo9F3cnDSZmugLzEarqZJ7dT/Ca5eOlDjmFMux4IfWJO7OKmwtJaL3ZN3ldehuKpfF5JDj2zp5+SplCoKMrJQVEu3tOgtzXwjFqwQExinkZNqJvTxdFWMkS3v5tJQhiMSNld0XGbpaOW8LkyD7NIg2COrXWMVWkDMYzNM+W3RsomVP1cJmZIp9x1M4/UG7vZVhrwnfgTkYlmG058I0B/uOVeoCeQStMbV7GtgzlY6Oqv9eGw/iGaXE37/7bskmvUmrJ4pdhGi1mvcGBGCBppeAm7aCRylEX2mJuelOiXPQSxug/Zl7B3a4/X96Fu0Xt0+UYe9P4YTh3q3rHZFcNwwmuYIw4DOhj2/d1FDDbn0qDnK7q/T5K9aWskr5/JWpGEIigKGk4AmNY3ygy7RShGNoRFc6oJ9p3nAwy/pz6ZgNTwEuFeU4/+JjxQ9WkVsSN0e3Za5KFyKr7/Ci1agwKJz76LWdee5qU9ix/puq030YyMyRL09AhoRUyIHT3jpfrdFgnGZiNcSThkTnzwgcOBIbT2hsa/gnnd0N8lq24n/midJ0mxCWqFEtB3cetXROLEhp+KHTlyATT8dPFxX16PXzXZdUXbK679lzYvlX0IA2hiVPyh+d02jNPlialNseiy0aabZ61+JM6Pb43KRVfDWZpT2teO5zxxympZPbEqcmXcAMpdT/Lrv3eo0qKpwdw7G5OkxkPMnQHUExDFN9/PVGebPVWNS2mcNpqieCTaWeQulC0LZwuXcAvoCQDwRpdCtNR0OtdKq4a7Zyphij4IHI2MjFj0bqXF07ztpqmngl9AdXDMBGkYZfWA7AsSiibYN0ULQoHoVidtRJcxRaoraQ5defW/cLcF03ucHXM5Wm+uIl26x2MBy2WUJHUMNd1D920NwtZDg7GkDKp3IfMUH0m7VIAk4Ld9n82NSdy96bDatZMaE6cnCadc5ZA0D6VYSz6TRZOtoFQLV+lKhY6A15K0xhof7JIOokS5OSxH8UL4TD368MT4aY2Z8K7R0rAmhDXqX9FsLjETJNr/tcsKik2QlFcIZOKX/oF0vCeZf2dE2LJvUPW+Ti5AH9nuvZN021zjfS8bRI0AkflK/VoEqJtnbqfeO95fv/kRJCk3W8DIVBT5GxoXMimcJL8+UgxZ5pwUTmW6g8unQE7dKplzK6Knx1kjavN5aXN5oU4v6jTUmzo4Hgk2i9/Ym4A6ERS0UHJpnDAxU2tsHvoiQl38+V5tdYqRvK18ol7McMBA+PvVKxeqKf+tKWrRUQdsMCBPI8KHHuNql25Xk5uvVn+2TUqbj0AYCm400jM+9CRr+ylNwqqIitD6yIIRkR3wueTM7qPJwcGAQfWCWiMe9m0noPZKCWjpl1LsQ/YJ5VjnhbWEKj7YaYSsHYnqqcCIZ8dIcMS+c+Od/nVWK6TML1DHrd1NkD0CKs8mHJhVuC+FIinpvqBl9NGxqZsdj/LDSJG6c3b/PjImWZWd58Bxo1zfBSoaYRjY1EEYa91DgzXlH2tlDnrtha0o3HTHdQpwN//UijzcWhJC9cwAjwqQnk4vr2HnGEfCfOcCDeSzi2DGTiHew3o3Rz7N1awMPWQHY7rmrHZRJnCE87lHftuw6Z8E/+ohIxNNcxudnqS9dhfIfveKkxLmBTEuC7KEi7grlCJvPej54AGItLS6VHblST5U23rXP3QxNsrMSdUsYFBaROiAFY/aNMgM+f9pxx8wFbiPplrXAOPHCJpNUWm3whlRVv6tFGk83Cs44QAMZReYh9kYLSV+DLD4IaplUf1TlcjHdacmDr97qjnytHGehbm0BPVPdHcwaWej5S0VigMRcAcgyAfq4GoM1C4lIO14O+uosQjz1gMIu6GeQG5dIj948ET4BhjStNv0MERwWXkWxn7KWT2rvAwC3WLjEpASjc7rQKPVgxSxrkwhBLDMenMd01U+CqZ+q5YVGCkgIaIQyEZTbYHOJuFEZs4Tgh0Sv+iAEh8sLj4D/4ava3pq1CUpdQNmclgu8/y/zDdBKED/DTkCrxKbDvO6tNqRg17Bg7friAXdCj33hfFflDfgcpmoYLoPMpSNhFwwrq/niT6kLtSep+xu4Mr8l1X5i9XeqU+i9tUDUvbfvdbbBqEpQoVlUmT/UvdL/xcntl0mcSeu7BCJX/+m17oK5ZNd4aEGpwP0yZHhRSkxa9M4r72NBEyOh+ttMx/LhSt+IPr3w+EljyMCNSc0JhQSO58DDe8VjvswX9M/xMu/qy++BUFg2te1R55eEPBB9bmbujldvnmXVqo/8S76Wy1/luhwDrTA94L5PMNJNBoDiV02ftCgREqO9W82P+9UGatx5wP//aMVCklv3Pq3AiVHMTY/71Q/uF2HP5VMbN8XXzrlwasXBTq/5JifLRWP/ktPf/mIluIFoF/KKx0+m//PsvfrP8H1fCIEI7YzJIAAAAASUVORK5CYII=
+    " alt="logo.com">
+
+      <ul class="hidden md:flex gap-8 font-semibold">
+        <li><a href="#">MENU</a></li>
+        <li><a href="#">REWARDS</a></li>
+        <li><a href="#">GIFT CARDS</a></li>
+      </ul>
+    </div>
+
+   
+    <div class="flex items-center gap-4">
+      <span class="hidden md:block font-semibold">📍 Find a store</span>
+      <a href="#" class="signin">Sign in</a>
+      <a href="#" class="join">Join Now</a>
+    </div>
+
+  
+</header>
+
+
+<section class="column">
+  <div class="column-content">
+    <h3 class="text-white">It's a great day for coffee</h3>
+    <a href="#" class="order-btn">Start an order</a>
+  </div>
+</section>
+ <section class="bg-[#006241] text-white  mt-8 flex justify-between items-center text-center md:grid-cols-2"></section> -->
+ <div class="grid grid-cols-2  md:grid-cols-2">
+<img src="https://content-prod-live.cert.starbucks.com/binary/v2/asset/137-105306.jpg" alt=""
+width="800px">
+ <section class="bg-[#006241] text-white  mt-8 flex justify-center items-center p-8 md:p-12 ">
+<div class="max-w-2xl text-center space-y-8">
+  <h2 class="text-4xl mb-4 md:text-5xl font-semibold  ">Caramel protein is here</h2>
+
+<p class="text-lg leading-relaxed mb-6  ">Power up with the new Caramel Protein Latte and<br>
+Caramel Protein Matcha. Handcrafted with Protein-<br>boosted Milk for upto 31 grams of protein per granade.<br>
+Enjoy hot or iced with sugar free options<br>
+<button class=" mt-6 px-8 py-3 bg-white text-green-700 rounded-full font-semibold hover:bg-gray-100 transition">Explore Caramal Protien</button>
+
+</div>
+</div>
+
+</section>
+
+
+<section>
+  <div>
+  <div class="grid grid-cols-2">
+    <div class="flex flex-col  justify-center items-center  bg-[#f5f1eb] px-12 py-20 text-center space-y-6 m-10">
+      <h2 class="  text-3xl text-[#006342] font-semibold mb-4 pt-10">Hello, Pistachio</h2>
+
+
+       <p class="text-lg leading-relaxed mb-6  text-[#006342] max-w-md">A beloved flavor is back with the <br>
+      delicious new Pistachio Cortado, <br>
+      Pistachio Cream Cold Brew and favorite <br>
+      Pistachio Latte. Salty-sweet comfort any <br>
+      time of day.
+
+
+    </p>
+    <button class="mt-4 px-6 py-2 text-sm font-semibold b rounded-full cursor-pointer bg-white text-[#006241]  border border-[#006241] ">Explore Pistachio</button>
+    
+    </div>
+
+
+
+ <div >
+
+  <img class="w-full h-auto" src="https://content-prod-live.cert.starbucks.com/binary/v2/asset/137-105315.jpg" alt=""
+  >
+</div>
+</div>
+
+
+
+
+<!-- </section>
+<section class="bg-[#006242]  text-white flex items-center justify-center px-8 py-250">
+  <div class= "max-w-4xl text-center grid grid-cols-2">
+<img src="https://content-prod-live.cert.starbucks.com/binary/v2/asset/137-105422.jpg"  alt="">
+</div>
+</section>
+ -->
+
+
+<section class="bg-[#006242] text-white px-8 py-24">
+  <div class="max-w-8xl  mx-auto  grid grid-cols-2  md:grid-cols-2 items-center gap-10">
+
+  
+    
+      <img
+        src="https://content-prod-live.cert.starbucks.com/binary/v2/asset/137-105422.jpg"
+        alt="Starbucks drink"
+        class="w-full h-full object-cover"
+      />
+      <h1 class="">Snack smart with Khloé Kardashian</h1>
+
+    </div>
+  </div>
+
+</div>
+
+<h1>Snack smart with Khloé Kardashian</h1>
+
+
+</div>
+
+
+
+  </section>
+
+</body>
+</html> 
